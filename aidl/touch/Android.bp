@@ -3,6 +3,9 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
+soong_namespace {
+}
+
 cc_binary {
     name: "vendor.lineage.touch-service.motorola",
     init_rc: ["vendor.lineage.touch-service.motorola.rc"],

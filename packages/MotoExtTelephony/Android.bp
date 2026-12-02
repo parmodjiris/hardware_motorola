@@ -19,6 +19,6 @@ android_app {
     platform_apis: true,
     system_ext_specific: true,
     static_libs: [
-        "org.lineageos.settings.resources",
+        "co.aospa.resources",
     ],
 }
